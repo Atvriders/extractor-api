@@ -1,0 +1,12 @@
+version: "3.8"
+services:
+  extractor-api:
+    image: ghcr.io/atvriders/extractor-api:latest
+    ports:
+      - "4000:4000"
+    volumes:
+      - extractor-api-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  extractor-api-data:
